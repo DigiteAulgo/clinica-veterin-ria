@@ -1,0 +1,462 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\views\\agendamentos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:views\\agendamentos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\views\\agendamentos\\editardata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:views\\agendamentos\\editardata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\views\\agendamentos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:views\\agendamentos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\controllers\\agendamentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:controllers\\agendamentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\views\\pets\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:views\\pets\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\views\\pets\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:views\\pets\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\controllers\\petscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:controllers\\petscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\views\\tutores\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:views\\tutores\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\views\\tutores\\form.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:views\\tutores\\form.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\controllers\\tutorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:controllers\\tutorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\models\\dbpetshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:models\\dbpetshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\viewmodels\\agendamentoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:viewmodels\\agendamentoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\viewmodels\\petviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:viewmodels\\petviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\viewmodels\\tutorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:viewmodels\\tutorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\services\\cpfcriptografiaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:services\\cpfcriptografiaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\services\\senhahasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:services\\senhahasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\services\\utilitarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:services\\utilitarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|c:\\users\\moyse\\onedrive\\documentos\\zumbiblocks2backups\\nova pasta\\clinica veterin\u00E1ria\\apppetcare\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6A56AF5C-DF2B-4C3E-ACCE-E9928B80EA3F}|appPetCare.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Agendamentos\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Agendamentos\\Create.cshtml",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Agendamentos\\Create.cshtml",
+              "RelativeToolTip": "Views\\Agendamentos\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T00:18:41.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EditarData.cshtml",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Agendamentos\\EditarData.cshtml",
+              "RelativeDocumentMoniker": "Views\\Agendamentos\\EditarData.cshtml",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Agendamentos\\EditarData.cshtml",
+              "RelativeToolTip": "Views\\Agendamentos\\EditarData.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T00:17:08.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Agendamentos\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Agendamentos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Agendamentos\\Index.cshtml",
+              "RelativeToolTip": "Views\\Agendamentos\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T00:15:04.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AgendamentosController.cs",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Controllers\\AgendamentosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AgendamentosController.cs",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Controllers\\AgendamentosController.cs",
+              "RelativeToolTip": "Controllers\\AgendamentosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T00:13:21.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Pets\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Pets\\Create.cshtml",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Pets\\Create.cshtml",
+              "RelativeToolTip": "Views\\Pets\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T00:12:19.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Pets\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Pets\\Index.cshtml",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Pets\\Index.cshtml",
+              "RelativeToolTip": "Views\\Pets\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T00:10:10.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PetsController.cs",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Controllers\\PetsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PetsController.cs",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Controllers\\PetsController.cs",
+              "RelativeToolTip": "Controllers\\PetsController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T00:08:21.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form.cshtml",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Tutores\\Form.cshtml",
+              "RelativeDocumentMoniker": "Views\\Tutores\\Form.cshtml",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Tutores\\Form.cshtml",
+              "RelativeToolTip": "Views\\Tutores\\Form.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T00:07:23.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Tutores\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Tutores\\Index.cshtml",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Tutores\\Index.cshtml",
+              "RelativeToolTip": "Views\\Tutores\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T00:05:32.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TutoresController.cs",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Controllers\\TutoresController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TutoresController.cs",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Controllers\\TutoresController.cs",
+              "RelativeToolTip": "Controllers\\TutoresController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T23:59:12.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "dbPetShopContext.cs",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Models\\dbPetShopContext.cs",
+              "RelativeDocumentMoniker": "Models\\dbPetShopContext.cs",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Models\\dbPetShopContext.cs",
+              "RelativeToolTip": "Models\\dbPetShopContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T23:54:55.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T23:44:14.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T23:42:34.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T23:29:15.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T23:39:30.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T23:33:49.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T23:28:02.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AgendamentoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\ViewModels\\AgendamentoViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\AgendamentoViewModel.cs",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\ViewModels\\AgendamentoViewModel.cs",
+              "RelativeToolTip": "ViewModels\\AgendamentoViewModel.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T23:27:10.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PetViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\ViewModels\\PetViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\PetViewModel.cs",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\ViewModels\\PetViewModel.cs",
+              "RelativeToolTip": "ViewModels\\PetViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T23:25:24.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TutorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\ViewModels\\TutorViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\TutorViewModel.cs",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\ViewModels\\TutorViewModel.cs",
+              "RelativeToolTip": "ViewModels\\TutorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T23:24:21.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T23:23:37.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T23:16:16.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Utilitarios.cs",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Services\\Utilitarios.cs",
+              "RelativeDocumentMoniker": "Services\\Utilitarios.cs",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Services\\Utilitarios.cs",
+              "RelativeToolTip": "Services\\Utilitarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T23:14:16.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SenhaHasher.cs",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Services\\SenhaHasher.cs",
+              "RelativeDocumentMoniker": "Services\\SenhaHasher.cs",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Services\\SenhaHasher.cs",
+              "RelativeToolTip": "Services\\SenhaHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T23:13:03.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CpfCriptografiaService.cs",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Services\\CpfCriptografiaService.cs",
+              "RelativeDocumentMoniker": "Services\\CpfCriptografiaService.cs",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\Services\\CpfCriptografiaService.cs",
+              "RelativeToolTip": "Services\\CpfCriptografiaService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T23:10:01.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\moyse\\OneDrive\\Documentos\\ZumbiBlocks2Backups\\Nova pasta\\clinica veterin\u00E1ria\\appPetCare\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-03T23:02:55.754Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+﻿@model AgendamentoViewModel
+@{
+    ViewData["Title"] = "Novo agendamento";
+}
+
+<h1 class="h3">Novo agendamento</h1>
+
+<form method="post" asp-antiforgery="true" class="col-lg-7">
+    <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+    <div class="mb-3">
+        <label asp-for="PetId" class="form-label"></label>
+        <select asp-for="PetId" asp-items="(SelectList)ViewBag.Pets" class="form-select">
+            <option value="">Selecione o pet…</option>
+        </select>
+        <span asp-validation-for="PetId" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="DataHora" class="form-label"></label>
+        <input type="datetime-local" name="DataHora" id="DataHora" class="form-control"
+               value="@(Model.DataHora?.ToString("yyyy-MM-ddTHH:mm"))" />
+        <span asp-validation-for="DataHora" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Servico" class="form-label"></label>
+        <input asp-for="Servico" class="form-control" />
+        <span asp-validation-for="Servico" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success">Salvar</button>
+    <a class="btn btn-outline-secondary" asp-action="Index">Cancelar</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,48 @@
+﻿@model List<AgendamentoListaItem>
+@{
+    ViewData["Title"] = "Agendamentos";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-2">
+    <h1 class="h3 mb-0">Agendamentos</h1>
+    <a class="btn btn-success" asp-action="Create">+ Novo agendamento</a>
+</div>
+<p class="text-muted">Ordenados por data. O CPF é exibido parcialmente mascarado.</p>
+
+<div class="table-responsive">
+    <table class="table table-striped align-top">
+        <thead>
+            <tr><th>Data</th><th>Hora</th><th>Serviço</th><th>Status</th><th>Pet</th><th>Tutor</th><th></th></tr>
+        </thead>
+        <tbody>
+            @foreach (var a in Model)
+            {
+                <tr>
+                    <td>@a.DataHora.ToString("dd/MM/yyyy")</td>
+                    <td>@a.DataHora.ToString("HH:mm")</td>
+                    <td>@a.Servico</td>
+                    <td>
+                        <span class="badge @(a.StatusServico == "Realizada" ? "bg-success" : a.StatusServico == "Cancelada" ? "bg-danger" : "bg-warning text-dark")">@a.StatusServico</span>
+                    </td>
+                    <td>
+                        <strong>@a.PetNome</strong><br />
+                        @a.PetEspecie@(string.IsNullOrEmpty(a.PetRaca) ? "" : " · " + a.PetRaca)<br />
+                        <small class="text-muted">Nasc.: @(a.PetDataNascimento?.ToString("dd/MM/yyyy") ?? "—")</small>
+                    </td>
+                    <td>
+                        <strong>@a.TutorNome</strong><br />
+                        CPF: @a.TutorCpfMascarado<br />
+                        @a.TutorTelefone<br />
+                        @(a.TutorEmail ?? "—")<br />
+                        <small class="text-muted">@(a.TutorEndereco ?? "—")</small>
+                    </td>
+                    <td><a class="btn btn-outline-success btn-sm" asp-action="EditarData" asp-route-id="@a.Codigo">Alterar data</a></td>
+                </tr>
+            }
+            @if (!Model.Any())
+            {
+                <tr><td colspan="7" class="text-center text-muted py-4">Nenhum agendamento cadastrado.</td></tr>
+            }
+        </tbody>
+    </table>
+</div>

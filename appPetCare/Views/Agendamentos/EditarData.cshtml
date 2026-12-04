@@ -1,0 +1,29 @@
+﻿@model EditarDataViewModel
+@{
+    ViewData["Title"] = "Alterar data do agendamento";
+}
+
+<h1 class="h3">Alterar data do agendamento</h1>
+<p>
+    <strong>@Model.Descricao</strong><br />
+    <span class="text-muted">Data atual: @Model.DataAtual.ToString("dd/MM/yyyy")</span>
+</p>
+
+<form method="post" asp-antiforgery="true" class="col-lg-5">
+    <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+    <input type="hidden" asp-for="Codigo" />
+
+    <div class="mb-3">
+        <label asp-for="NovaData" class="form-label"></label>
+        <input type="date" name="NovaData" id="NovaData" class="form-control"
+               value="@(Model.NovaData?.ToString("yyyy-MM-dd"))" />
+        <span asp-validation-for="NovaData" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success">Salvar</button>
+    <a class="btn btn-outline-secondary" asp-action="Index">Cancelar</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

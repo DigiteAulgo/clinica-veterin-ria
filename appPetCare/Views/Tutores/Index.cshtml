@@ -1,0 +1,54 @@
+﻿@model List<TutorListaItem>
+@{
+    ViewData["Title"] = "Tutores";
+    var busca = ViewData["Busca"] as string;
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h3 mb-0">Tutores</h1>
+    <a class="btn btn-success" asp-action="Create">+ Novo tutor</a>
+</div>
+
+<form method="get" asp-action="Index" class="row g-2 mb-3">
+    <div class="col">
+        <input type="search" name="busca" value="@busca" class="form-control"
+               placeholder="Buscar por nome, CPF, telefone, e-mail ou endereço" />
+    </div>
+    <div class="col-auto">
+        <button type="submit" class="btn btn-success">Buscar</button>
+        @if (!string.IsNullOrWhiteSpace(busca))
+        {
+            <a class="btn btn-outline-secondary" asp-action="Index">Limpar</a>
+        }
+    </div>
+</form>
+
+@if (!string.IsNullOrWhiteSpace(busca))
+{
+    <p class="text-muted">@Model.Count resultado(s) para “@busca”.</p>
+}
+
+<div class="table-responsive">
+    <table class="table table-striped align-middle">
+        <thead>
+            <tr><th>Nome</th><th>CPF</th><th>Telefone</th><th>E-mail</th><th>Endereço</th><th></th></tr>
+        </thead>
+        <tbody>
+            @foreach (var t in Model)
+            {
+                <tr>
+                    <td>@t.Nome</td>
+                    <td>@t.CpfMascarado</td>
+                    <td>@t.Telefone</td>
+                    <td>@(t.Email ?? "—")</td>
+                    <td>@(t.Endereco ?? "—")</td>
+                    <td><a class="btn btn-outline-success btn-sm" asp-action="Edit" asp-route-id="@t.Codigo">Editar</a></td>
+                </tr>
+            }
+            @if (!Model.Any())
+            {
+                <tr><td colspan="6" class="text-center text-muted py-4">Nenhum tutor encontrado.</td></tr>
+            }
+        </tbody>
+    </table>
+</div>
